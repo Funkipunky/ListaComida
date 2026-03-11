@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ListaComida</string>
+    <string name="desayuno">Desayunos en Familia</string>
+    <string name="hamburguer">Hamburguesa extra grande</string>
+    <string name="pizza">Pizzas a la Orden</string>
+    <string name="postre">Disfruta de los postres</string>
+    <string name="pozole">Cualquier día es noche Mexicana con un rico Pozole</string>
+    <string name="tacos">Tacos de Guisado</string>
+</resources>
